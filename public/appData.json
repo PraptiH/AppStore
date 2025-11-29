@@ -1,0 +1,224 @@
+[
+  {
+    "id": "app001",
+    "name": "Programming Hero",
+    "developer": "Programming Hero Ltd.",
+    "thumbnail": "https://i.ibb.co/qYJYtJRC/banner-thumbnail.jpg",
+    "banner": "https://i.ibb.co/prvq6HM8/Ix-I18-R8-Y-400x400.jpg",
+    "downloads": 3500000,
+    "category": "Education",
+    "rating": 4.8,
+    "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+    "features": [
+      "Interactive coding lessons",
+      "Real-world projects",
+      "Gamified learning experience"
+    ],
+    "reviews": [
+      {
+        "user": "coder_nadia",
+        "rating": 5,
+        "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+      }
+    ]
+  },
+  {
+    "id": "app002",
+    "name": "Duolingo",
+    "developer": "Duolingo Inc.",
+    "thumbnail": "https://i.ibb.co/gZLDgR4T/images-1.png",
+    "banner": "https://i.ibb.co/jvb9KgBn/nb7dgu3hnmb3p6hdojvpuvnjqp6jc3sachvcdoaizecfr3dnitcq-3-0.png",
+    "downloads": 100000000,
+    "category": "Education",
+    "rating": 4.7,
+    "description": "Duolingo is a language learning app that helps you learn new languages with short, interactive lessons.",
+    "features": [
+      "Daily language practice",
+      "Gamified quizzes",
+      "Speech recognition"
+    ],
+    "reviews": [
+      {
+        "user": "language_lover",
+        "rating": 5,
+        "comment": "Great for learning languages on the go!"
+      }
+    ]
+  },
+  {
+    "id": "app003",
+    "name": "Trello",
+    "developer": "Atlassian",
+    "thumbnail": "https://i.ibb.co.com/mCP9w0R1/images.jpg",
+    "banner": "https://i.ibb.co.com/jvmCpgDt/images-2.png",
+    "downloads": 5000000,
+    "category": "Productivity",
+    "rating": 4.5,
+    "description": "Trello is a visual tool for organizing your work and life with boards, lists, and cards.",
+    "features": [
+      "Customizable workflows",
+      "Team collaboration",
+      "Drag-and-drop task management"
+    ],
+    "reviews": [
+      {
+        "user": "taskmaster88",
+        "rating": 4,
+        "comment": "Very useful for managing projects with small teams."
+      }
+    ]
+  },
+  {
+    "id": "app004",
+    "name": "Forest",
+    "developer": "Seekrtech",
+    "thumbnail": "https://i.ibb.co.com/qMx9M1Cn/1-Ye-PYpua-Mcip78jwkn5zy-PQ.png",
+    "banner": "https://i.ibb.co.com/VWM48Vcb/forest-app-explainer-1.jpg",
+    "downloads": 10000000,
+    "category": "Productivity",
+    "rating": 4.7,
+    "description": "Forest helps you stay focused by planting virtual trees when you stay off your phone.",
+    "features": [
+      "Focus timer",
+      "Visual productivity tracking",
+      "Grow your own forest"
+    ],
+    "reviews": [
+      {
+        "user": "focusfan",
+        "rating": 5,
+        "comment": "Love this app! It really helps me stay off distractions."
+      }
+    ]
+  },
+  {
+    "id": "app005",
+    "name": "Clash Royale",
+    "developer": "Supercell",
+    "thumbnail": "https://i.ibb.co.com/wNg52wf9/channels4-profile.jpg",
+    "banner": "https://i.ibb.co.com/jPdBwwRM/maxresdefault.jpg",
+    "downloads": 500000000,
+    "category": "Gaming",
+    "rating": 4.3,
+    "description": "Clash Royale is a real-time multiplayer game starring the Royales and your favorite Clash characters.",
+    "features": [
+      "Real-time multiplayer battles",
+      "Trophy-based ranking system",
+      "Clan wars and tournaments"
+    ],
+    "reviews": [
+      {
+        "user": "gamerzain",
+        "rating": 4,
+        "comment": "Addictive and strategic. Great game!"
+      }
+    ]
+  },
+  {
+    "id": "app006",
+    "name": "Candy Crush Saga",
+    "developer": "King",
+    "thumbnail": "https://i.ibb.co.com/q3kFyVZB/Candy-Crush-Featured-Image.jpg",
+    "banner": "https://i.ibb.co.com/FLTxdPSN/images-1.jpg",
+    "downloads": 1000000000,
+    "category": "Gaming",
+    "rating": 4.4,
+    "description": "Candy Crush Saga is a legendary puzzle game loved by millions of players around the world.",
+    "features": [
+      "Hundreds of levels",
+      "Daily rewards",
+      "Colorful graphics"
+    ],
+    "reviews": [
+      {
+        "user": "sweetfan99",
+        "rating": 5,
+        "comment": "So satisfying! Never gets old."
+      }
+    ]
+  },
+  {
+    "id": "app007",
+    "name": "Google Classroom",
+    "developer": "Google LLC",
+    "thumbnail": "https://i.ibb.co.com/zhWJP6wW/google-classroom-logo-blue.png",
+    "banner": "https://i.ibb.co.com/JRQTH0sm/images-2.jpg",
+    "downloads": 50000000,
+    "category": "Education",
+    "rating": 4.6,
+    "description": "Google Classroom is a free service for schools that makes it easy to create, distribute, and grade assignments.",
+    "features": [
+      "Seamless assignment distribution",
+      "Student-teacher communication",
+      "Integration with Google Drive"
+    ],
+    "reviews": [
+      {
+        "user": "teacher_sami",
+        "rating": 5,
+        "comment": "Very useful for managing my class remotely."
+      }
+    ]
+  },
+  {
+    "id": "app008",
+    "name": "Notion",
+    "developer": "Notion Labs, Inc.",
+    "thumbnail": "https://i.ibb.co.com/4gggCd7g/Notion-logo.png",
+    "banner":"https://i.ibb.co.com/QvywYBXn/images-3.jpg",
+    "downloads": 2000000,
+    "category": "Productivity",
+    "rating": 4.9,
+    "description": "Notion is an all-in-one workspace where you can write, plan, collaborate, and get organized.",
+    "features": [
+      "Notes and docs",
+      "Tasks and databases",
+      "Real-time collaboration"
+    ],
+    "reviews": [
+      {
+        "user": "organize_me",
+        "rating": 5,
+        "comment": "Perfect for both personal and team use."
+      }
+    ]
+  },
+  {
+    "id": "app009",
+    "name": "Fitbit",
+    "developer": "Fitbit Inc.",
+    "thumbnail": "https://i.ibb.co.com/nNFDjKQQ/unnamed.png",
+    "banner": "https://i.ibb.co.com/9dBN6RM/images-4.jpg",
+    "downloads": 50000000,
+    "category": "Health",
+    "rating": 4.5,
+    "description": "Fitbit helps you track your steps, workouts, sleep, and overall health with easy-to-read insights.",
+    "features": ["Step tracking", "Heart rate monitoring", "Sleep insights"],
+    "reviews": [
+      {
+        "user": "fitfan",
+        "rating": 5,
+        "comment": "Really motivates me to walk more every day!"
+      }
+    ]
+  },
+  {
+    "id": "app010",
+    "name": "MyFitnessPal",
+    "developer": "Under Armour, Inc.",
+    "thumbnail": "https://i.ibb.co.com/rRX0j2pT/physical-fitness.png",
+    "banner": "https://i.ibb.co.com/ks9vsjbF/banner.jpg",
+    "downloads": 100000000,
+    "category": "Health",
+    "rating": 4.6,
+    "description": "MyFitnessPal is a calorie counter and diet tracker that helps you reach your fitness and nutrition goals.",
+    "features": ["Calorie tracking", "Meal logging", "Nutrition insights"],
+    "reviews": [
+      {
+        "user": "healthnut",
+        "rating": 5,
+        "comment": "Super helpful for tracking my diet and staying on track."
+      }
+    ]
+  }
+]
